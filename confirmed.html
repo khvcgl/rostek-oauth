@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>RosteK — Kayıt Tamamlandı</title>
+<style>
+  *{box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif}
+  body{margin:0;background:#fdf9f0;color:#1a1a1a;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px}
+  .card{background:#fff;border-radius:18px;box-shadow:0 8px 30px rgba(0,0,0,.08);max-width:390px;width:100%;padding:38px 30px;text-align:center}
+  .check{width:72px;height:72px;border-radius:50%;background:#e6f4ea;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-size:42px;font-weight:700;color:#006e28;line-height:1}
+  h1{font-size:22px;margin:0 0 8px;color:#006e28}
+  .sub{font-size:15px;color:#555;margin:0 0 26px;line-height:1.6}
+  .logo{width:84px;height:84px;border-radius:20px;box-shadow:0 4px 14px rgba(0,0,0,.12);margin:0 auto 8px;display:block}
+  .brand{font-size:16px;font-weight:800;color:#1a1a1a;margin:0 0 2px;letter-spacing:.3px}
+  .tag{font-size:11.5px;font-weight:600;color:#4a8c5e;margin:0 0 24px;letter-spacing:.4px;text-transform:uppercase}
+  .btn{display:block;width:100%;padding:15px;background:#006e28;color:#fff;border:0;border-radius:12px;font-size:16px;font-weight:600;text-decoration:none}
+  .hint{font-size:12.5px;color:#999;margin-top:16px;line-height:1.5}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="check">&#10003;</div>
+    <h1>Kayıt başarıyla tamamlandı!</h1>
+    <p class="sub">RosteK hesabın doğrulandı. Artık giriş yapıp roster'ını yükleyebilir, ekibinle paylaşabilirsin.</p>
+    <img class="logo" src="rostek-icon.png" alt="RosteK">
+    <p class="brand">RosteK</p>
+    <p class="tag">Roster Share Application</p>
+    <a class="btn" href="rostek://">Uygulamayı Aç</a>
+    <p class="hint">Buton açmazsa telefonundaki RosteK uygulamasını elle aç ve giriş yap.</p>
+  </div>
+  <script>
+    // E-posta onay linkinden gelince uygulamayı otomatik açmayı dene (deep-link rostek://)
+    setTimeout(function(){ try { window.location.href = 'rostek://'; } catch (e) {} }, 600);
+  </script>
+</body>
+</html>
